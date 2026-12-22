@@ -1,0 +1,16 @@
+name: Correct the comparison
+description: A cell in the comparison table is wrong or out of date
+title: "Correction: "
+body:
+  - type: input
+    id: project
+    attributes: {label: Project and column}
+    validations: {required: true}
+  - type: input
+    id: source
+    attributes: {label: Link to the documentation or code that shows it}
+    validations: {required: true}
+  - type: textarea
+    id: change
+    attributes: {label: "What should the cell say?"}
+    validations: {required: true}

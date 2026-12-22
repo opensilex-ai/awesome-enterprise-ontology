@@ -1,0 +1,626 @@
+[
+  {
+    "id": "platforms",
+    "title": {
+      "en": "Enterprise platforms",
+      "zh": "企业平台"
+    },
+    "entries": [
+      {
+        "name": "Palantir Foundry Ontology",
+        "url": "https://www.palantir.com/docs/foundry/ontology/overview/",
+        "en": "Operational layer that maps data to objects and links, and changes them through action types and functions.",
+        "zh": "把数据映射为对象和关系，并通过 action type 和函数修改它们的运营层。"
+      },
+      {
+        "name": "Databricks Unity Ontology",
+        "url": "https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai",
+        "en": "Context layer in Unity Catalog that combines curated pages with learned snippets, served to agents over MCP.",
+        "zh": "Unity Catalog 中的上下文层，结合人工维护的页面和自动学习的片段，通过 MCP 提供给 agent。"
+      },
+      {
+        "name": "Microsoft Fabric IQ",
+        "url": "https://learn.microsoft.com/en-us/fabric/iq/overview",
+        "en": "Fabric workload that binds a business ontology to data in OneLake and grounds data and operations agents.",
+        "zh": "Fabric 的工作负载，把业务 ontology 绑定到 OneLake 数据，为 agent 提供依据。"
+      },
+      {
+        "name": "Snowflake Business Ontology",
+        "url": "https://docs.snowflake.com/en/user-guide/snowflake-horizon/business-ontology",
+        "en": "Governed definitions in Horizon Catalog, bound to semantic views and other assets.",
+        "zh": "Horizon Catalog 中受治理的业务定义，绑定到语义视图和其他资产。"
+      }
+    ]
+  },
+  {
+    "id": "layers",
+    "title": {
+      "en": "Open source ontology and context layers",
+      "zh": "开源 ontology 与上下文层"
+    },
+    "entries": [
+      {
+        "name": "NVIDIA Auto Ontology",
+        "url": "https://github.com/NVIDIA/auto-ontology",
+        "en": "Drafts an ontology from schemas, metadata and query history, then serves it to agents.",
+        "zh": "从 schema、元数据和查询历史起草 ontology，再提供给 agent。"
+      },
+      {
+        "name": "Unity Catalog",
+        "url": "https://github.com/unitycatalog/unitycatalog",
+        "en": "Open catalog for data and AI. The Unity Ontology prototype is on its `ontology` branch.",
+        "zh": "面向数据与 AI 的开放目录。Unity Ontology 原型在 `ontology` 分支。"
+      },
+      {
+        "name": "Semantica",
+        "url": "https://github.com/semantica-agi/semantica",
+        "en": "Graph-native semantic layer with decision records, rules and PROV-O provenance.",
+        "zh": "图原生语义层，带决策记录、规则和 PROV-O 来源追溯。"
+      },
+      {
+        "name": "Utopia",
+        "url": "https://github.com/deeplethe/utopia",
+        "en": "Self-hosted enterprise world model on a bitemporal knowledge graph in PostgreSQL.",
+        "zh": "可自托管的企业世界模型，基于 PostgreSQL 上的双时态知识图谱。"
+      },
+      {
+        "name": "Helix Foundry",
+        "url": "https://github.com/HelixDB/helix-foundry",
+        "en": "Turns databases, SaaS tools and documents into one ontology, with each fact traced to its source.",
+        "zh": "把数据库、SaaS 和文档整合成一个 ontology，每条事实可追溯来源。"
+      },
+      {
+        "name": "Context Ontology Accelerator",
+        "url": "https://github.com/aws/context-ontology-accelerator",
+        "en": "Semantic context layer from AWS combining knowledge graphs, formal ontologies and rules.",
+        "zh": "AWS 的语义上下文层，结合知识图谱、形式化 ontology 和规则。"
+      },
+      {
+        "name": "OntoBricks",
+        "url": "https://github.com/databrickslabs/ontobricks",
+        "en": "Builds knowledge graphs over Databricks tables with OWL, SHACL and R2RML.",
+        "zh": "用 OWL、SHACL 和 R2RML 在 Databricks 表上构建知识图谱。"
+      },
+      {
+        "name": "Auto Ontology MCP",
+        "url": "https://github.com/gogoymh/auto-ontology-mcp",
+        "en": "Independent MCP server that keeps ontologies and facts in a store assistants can query.",
+        "zh": "独立开发的 MCP server，把 ontology 和事实存成可供助手查询的库。"
+      },
+      {
+        "name": "Operational Ontology",
+        "url": "https://github.com/gura105/operational-ontology",
+        "en": "Minimal, readable reference implementation with action-gated writes, audit and write-back.",
+        "zh": "极简可读的参考实现，写入必须经过 action，带审计和回写。"
+      },
+      {
+        "name": "foundry-ontology-open",
+        "url": "https://github.com/cloudbadal007/foundry-ontology-open",
+        "en": "Independent Python implementation of a Foundry-style ontology with OWL and SHACL export.",
+        "zh": "独立的 Python 实现，仿 Foundry 式 ontology，支持导出 OWL 和 SHACL。"
+      },
+      {
+        "name": "Palantir OSDK for TypeScript",
+        "url": "https://github.com/palantir/osdk-ts",
+        "en": "Client libraries for building applications on a Foundry ontology.",
+        "zh": "基于 Foundry ontology 开发应用的客户端库。"
+      },
+      {
+        "name": "Palantir MCP",
+        "url": "https://github.com/palantir/palantir-mcp",
+        "en": "MCP server from Palantir.",
+        "zh": "Palantir 官方 MCP server。"
+      }
+    ]
+  },
+  {
+    "id": "build",
+    "title": {
+      "en": "Building ontologies from data",
+      "zh": "从数据构建 ontology"
+    },
+    "entries": [
+      {
+        "name": "Ontology Anything",
+        "url": "https://github.com/gogoymh/ontology-anything",
+        "en": "Extracts a schema-grounded ontology from documents, tables, code and media, with a source for every fact.",
+        "zh": "从文档、表格、代码和音视频中抽取符合 schema 的 ontology，每条事实带来源。"
+      },
+      {
+        "name": "EvoOntology",
+        "url": "https://github.com/ruc-datalab/EvoOntology",
+        "en": "Builds and evolves an ontology layer for data agents, as a Claude Code and Codex plugin.",
+        "zh": "以 Claude Code / Codex 插件形式，为数据 agent 建立并演化本体层。"
+      },
+      {
+        "name": "OntoGPT",
+        "url": "https://github.com/monarch-initiative/ontogpt",
+        "en": "LLM-based extraction of structured knowledge, including the SPIRES method.",
+        "zh": "基于 LLM 的结构化知识抽取，包含 SPIRES 方法。"
+      },
+      {
+        "name": "DeepOnto",
+        "url": "https://github.com/KRR-Oxford/DeepOnto",
+        "en": "Ontology engineering with deep learning and language models.",
+        "zh": "用深度学习和语言模型做本体工程。"
+      },
+      {
+        "name": "OntoPOC",
+        "url": "https://github.com/Longado/ontopoc",
+        "en": "Human confirmation gate between a team's data and the AI that answers from it.",
+        "zh": "在团队数据和回答问题的 AI 之间设置人工确认关口。"
+      },
+      {
+        "name": "Meta Ontology Lean",
+        "url": "https://github.com/gogoymh/meta-ontology-lean",
+        "en": "Checks mappings between different groups' ontologies with the Lean prover.",
+        "zh": "用 Lean 证明器检查不同团队 ontology 之间的映射。"
+      }
+    ]
+  },
+  {
+    "id": "semantic",
+    "title": {
+      "en": "Semantic layers",
+      "zh": "语义层"
+    },
+    "entries": [
+      {
+        "name": "Cube",
+        "url": "https://github.com/cube-js/cube",
+        "en": "Semantic layer for AI, BI and embedded analytics.",
+        "zh": "面向 AI、BI 和嵌入式分析的语义层。"
+      },
+      {
+        "name": "MetricFlow",
+        "url": "https://github.com/dbt-labs/metricflow",
+        "en": "Define and maintain metrics in code, from dbt Labs.",
+        "zh": "dbt Labs 出品，用代码定义和维护指标。"
+      },
+      {
+        "name": "WrenAI",
+        "url": "https://github.com/Canner/WrenAI",
+        "en": "Governed text-to-SQL for agents through an open context layer.",
+        "zh": "通过开放上下文层，为 agent 提供受治理的 text-to-SQL。"
+      },
+      {
+        "name": "Ontology2SQL",
+        "url": "https://github.com/deeplethe/ontology2sql",
+        "en": "Ontology-grounded text-to-SQL, evaluated on BIRD Mini-Dev.",
+        "zh": "基于 ontology 的 text-to-SQL，在 BIRD Mini-Dev 上评测。"
+      }
+    ]
+  },
+  {
+    "id": "catalogs",
+    "title": {
+      "en": "Catalogs and metadata",
+      "zh": "目录与元数据"
+    },
+    "entries": [
+      {
+        "name": "OpenMetadata",
+        "url": "https://github.com/open-metadata/OpenMetadata",
+        "en": "Metadata platform with business semantics, lineage and an MCP server.",
+        "zh": "元数据平台，含业务语义、血缘和 MCP server。"
+      },
+      {
+        "name": "DataHub",
+        "url": "https://github.com/datahub-project/datahub",
+        "en": "Metadata and context platform for data and AI.",
+        "zh": "面向数据和 AI 的元数据与上下文平台。"
+      },
+      {
+        "name": "Apache Atlas",
+        "url": "https://github.com/apache/atlas",
+        "en": "Metadata management and governance for Hadoop and beyond.",
+        "zh": "Hadoop 及其他平台的元数据管理与治理。"
+      }
+    ]
+  },
+  {
+    "id": "graphs",
+    "title": {
+      "en": "Knowledge graphs for agents",
+      "zh": "面向 agent 的知识图谱"
+    },
+    "entries": [
+      {
+        "name": "GraphRAG",
+        "url": "https://github.com/microsoft/graphrag",
+        "en": "Graph-based retrieval-augmented generation from Microsoft.",
+        "zh": "微软的图检索增强生成。"
+      },
+      {
+        "name": "Graphiti",
+        "url": "https://github.com/getzep/graphiti",
+        "en": "Real-time knowledge graphs for agents.",
+        "zh": "面向 agent 的实时知识图谱。"
+      },
+      {
+        "name": "Cognee",
+        "url": "https://github.com/topoteretes/cognee",
+        "en": "Agent memory backed by graphs and vectors.",
+        "zh": "基于图和向量的 agent 记忆。"
+      },
+      {
+        "name": "Neo4j GraphRAG for Python",
+        "url": "https://github.com/neo4j/neo4j-graphrag-python",
+        "en": "GraphRAG library for Neo4j.",
+        "zh": "Neo4j 的 GraphRAG 库。"
+      },
+      {
+        "name": "agentic-graphrag",
+        "url": "https://github.com/ontogr/agentic-graphrag",
+        "en": "Context graphs that link enterprise knowledge, conversations and decision traces.",
+        "zh": "连接企业知识、对话和决策轨迹的上下文图谱。"
+      }
+    ]
+  },
+  {
+    "id": "policy",
+    "title": {
+      "en": "Policy and authorization",
+      "zh": "策略与授权"
+    },
+    "entries": [
+      {
+        "name": "Open Policy Agent",
+        "url": "https://github.com/open-policy-agent/opa",
+        "en": "General-purpose policy engine.",
+        "zh": "通用策略引擎。"
+      },
+      {
+        "name": "Cedar",
+        "url": "https://github.com/cedar-policy/cedar",
+        "en": "Authorization policy language and engine.",
+        "zh": "授权策略语言与引擎。"
+      },
+      {
+        "name": "OpenFGA",
+        "url": "https://github.com/openfga/openfga",
+        "en": "Relationship-based authorization inspired by Google Zanzibar.",
+        "zh": "受 Google Zanzibar 启发的关系型授权。"
+      },
+      {
+        "name": "OpenAPPA",
+        "url": "https://github.com/archestra-ai/OpenAPPA",
+        "en": "Deterministic guardrails for agents.",
+        "zh": "面向 agent 的确定性护栏。"
+      },
+      {
+        "name": "ODRL",
+        "url": "https://www.w3.org/TR/odrl-model/",
+        "en": "W3C model for permissions, prohibitions and obligations.",
+        "zh": "W3C 的许可、禁止和义务模型。"
+      }
+    ]
+  },
+  {
+    "id": "standards",
+    "title": {
+      "en": "Standards",
+      "zh": "标准"
+    },
+    "entries": [
+      {
+        "name": "Apache Ossie (incubating)",
+        "url": "https://github.com/apache/ossie",
+        "en": "Vendor-neutral format for exchanging semantic models and ontologies. Whether it should [describe actions](https://datalakehousehub.com/blog/ossie-actions-describe-not-execute-agents/) is under discussion.",
+        "zh": "交换语义模型和 ontology 的厂商中立格式。是否应该[描述 action](https://datalakehousehub.com/blog/ossie-actions-describe-not-execute-agents/) 仍在讨论。"
+      },
+      {
+        "name": "RDF 1.1",
+        "url": "https://www.w3.org/TR/rdf11-primer/",
+        "en": "Graph data model that the other W3C standards here build on.",
+        "zh": "图数据模型，是下列 W3C 标准的基础。"
+      },
+      {
+        "name": "OWL 2",
+        "url": "https://www.w3.org/TR/owl2-overview/",
+        "en": "Web Ontology Language for classes, properties and axioms.",
+        "zh": "描述类、属性和公理的本体语言。"
+      },
+      {
+        "name": "SHACL",
+        "url": "https://www.w3.org/TR/shacl/",
+        "en": "Constraints for validating graph data.",
+        "zh": "校验图数据的约束语言。"
+      },
+      {
+        "name": "SKOS",
+        "url": "https://www.w3.org/TR/skos-reference/",
+        "en": "Glossaries, taxonomies and thesauri.",
+        "zh": "术语表、分类和叙词表。"
+      },
+      {
+        "name": "PROV-O",
+        "url": "https://www.w3.org/TR/prov-o/",
+        "en": "Provenance: which activity and agent produced what.",
+        "zh": "来源追溯：什么由哪个活动和主体产生。"
+      },
+      {
+        "name": "R2RML",
+        "url": "https://www.w3.org/TR/r2rml/",
+        "en": "Mappings from relational databases to RDF.",
+        "zh": "关系数据库到 RDF 的映射。"
+      },
+      {
+        "name": "SPARQL 1.1",
+        "url": "https://www.w3.org/TR/sparql11-query/",
+        "en": "Query language for RDF.",
+        "zh": "RDF 查询语言。"
+      }
+    ]
+  },
+  {
+    "id": "ontologies",
+    "title": {
+      "en": "Reusable ontologies",
+      "zh": "可复用的 ontology"
+    },
+    "entries": [
+      {
+        "name": "gist",
+        "url": "https://github.com/semanticarts/gist",
+        "en": "Compact upper ontology for enterprises, from Semantic Arts.",
+        "zh": "Semantic Arts 出品，精简的企业上层本体。"
+      },
+      {
+        "name": "FIBO",
+        "url": "https://github.com/edmcouncil/fibo",
+        "en": "Financial Industry Business Ontology, from the EDM Council.",
+        "zh": "EDM Council 的金融行业业务本体。"
+      },
+      {
+        "name": "Brick",
+        "url": "https://github.com/BrickSchema/Brick",
+        "en": "Metadata schema for buildings and their equipment.",
+        "zh": "楼宇及设备的元数据模型。"
+      },
+      {
+        "name": "BFO 2020",
+        "url": "https://github.com/BFO-ontology/BFO-2020",
+        "en": "Basic Formal Ontology, the top-level ontology in ISO/IEC 21838-2.",
+        "zh": "基本形式本体，ISO/IEC 21838-2 的顶层本体。"
+      },
+      {
+        "name": "Schema.org",
+        "url": "https://github.com/schemaorg/schemaorg",
+        "en": "Shared vocabulary for organizations, products, orders and actions.",
+        "zh": "组织、产品、订单和 action 的通用词汇。"
+      }
+    ]
+  },
+  {
+    "id": "tools",
+    "title": {
+      "en": "Modeling and validation tools",
+      "zh": "建模与校验工具"
+    },
+    "entries": [
+      {
+        "name": "Protégé",
+        "url": "https://github.com/protegeproject/protege",
+        "en": "Desktop ontology editor.",
+        "zh": "桌面本体编辑器。"
+      },
+      {
+        "name": "LinkML",
+        "url": "https://github.com/linkml/linkml",
+        "en": "Model in YAML, then generate JSON Schema, OWL, SHACL and Pydantic.",
+        "zh": "用 YAML 建模，再生成 JSON Schema、OWL、SHACL 和 Pydantic。"
+      },
+      {
+        "name": "ROBOT",
+        "url": "https://github.com/ontodev/robot",
+        "en": "Command-line tool for automating ontology workflows.",
+        "zh": "自动化本体工作流的命令行工具。"
+      },
+      {
+        "name": "pySHACL",
+        "url": "https://github.com/RDFLib/pySHACL",
+        "en": "SHACL validator for Python.",
+        "zh": "Python 的 SHACL 校验器。"
+      },
+      {
+        "name": "RDFLib",
+        "url": "https://github.com/RDFLib/rdflib",
+        "en": "Python library for RDF.",
+        "zh": "Python 的 RDF 库。"
+      },
+      {
+        "name": "Owlready2",
+        "url": "https://github.com/pwin/owlready2",
+        "en": "Ontology-oriented programming in Python.",
+        "zh": "Python 的面向本体编程。"
+      },
+      {
+        "name": "WIDOCO",
+        "url": "https://github.com/dgarijo/Widoco",
+        "en": "Generates documentation pages for an ontology.",
+        "zh": "为本体生成文档页面。"
+      }
+    ]
+  },
+  {
+    "id": "databases",
+    "title": {
+      "en": "Graph databases and reasoners",
+      "zh": "图数据库与推理"
+    },
+    "entries": [
+      {
+        "name": "Apache Jena",
+        "url": "https://github.com/apache/jena",
+        "en": "Java framework and triple store.",
+        "zh": "Java 框架与三元组存储。"
+      },
+      {
+        "name": "Eclipse RDF4J",
+        "url": "https://github.com/eclipse-rdf4j/rdf4j",
+        "en": "Java framework for RDF.",
+        "zh": "Java 的 RDF 框架。"
+      },
+      {
+        "name": "Oxigraph",
+        "url": "https://github.com/oxigraph/oxigraph",
+        "en": "SPARQL database written in Rust.",
+        "zh": "用 Rust 编写的 SPARQL 数据库。"
+      },
+      {
+        "name": "Ontop",
+        "url": "https://github.com/ontop/ontop",
+        "en": "Queries relational databases as virtual knowledge graphs, without copying the data.",
+        "zh": "把关系数据库当作虚拟知识图谱查询，无需复制数据。"
+      },
+      {
+        "name": "TypeDB",
+        "url": "https://github.com/typedb/typedb",
+        "en": "Strongly typed database with inference.",
+        "zh": "带推理的强类型数据库。"
+      },
+      {
+        "name": "TerminusDB",
+        "url": "https://github.com/terminusdb/terminusdb",
+        "en": "Knowledge graph database with Git-style version control.",
+        "zh": "带 Git 式版本控制的知识图谱数据库。"
+      }
+    ]
+  },
+  {
+    "id": "benchmarks",
+    "title": {
+      "en": "Benchmarks",
+      "zh": "评测"
+    },
+    "entries": [
+      {
+        "name": "tau2-bench",
+        "url": "https://github.com/sierra-research/tau2-bench",
+        "en": "Agents using tools with users in real-world domains.",
+        "zh": "agent 在真实领域中与用户交互并使用工具。"
+      },
+      {
+        "name": "WorkArena",
+        "url": "https://github.com/ServiceNow/WorkArena",
+        "en": "Web agents on common knowledge-work tasks, from ServiceNow.",
+        "zh": "ServiceNow 出品，网页 agent 处理常见知识工作。"
+      },
+      {
+        "name": "Lingee-Bench",
+        "url": "https://github.com/kingdee/lingee-bench",
+        "en": "Business outcomes in finance, supply chain and manufacturing systems, from Kingdee.",
+        "zh": "金蝶出品，评测财务、供应链和制造系统中的业务结果。"
+      },
+      {
+        "name": "STATE-Bench",
+        "url": "https://github.com/microsoft/STATE-Bench",
+        "en": "Agents on enterprise workflows, from Microsoft.",
+        "zh": "微软出品，评测 agent 执行企业流程。"
+      },
+      {
+        "name": "Enterprise-Bench",
+        "url": "https://github.com/devrev/enterprise-bench",
+        "en": "Open benchmark for enterprise agents, from DevRev.",
+        "zh": "DevRev 出品的企业 agent 开放评测。"
+      },
+      {
+        "name": "Unity Ontology Lab",
+        "url": "https://github.com/Angel-Shresth/unity-ontology-lab",
+        "en": "Small independent test of whether an ontology layer improves agent answers, in Nepali and English.",
+        "zh": "小型独立测试：ontology 层能否改善 agent 的回答（尼泊尔语和英语）。"
+      }
+    ]
+  },
+  {
+    "id": "papers",
+    "title": {
+      "en": "Papers",
+      "zh": "论文"
+    },
+    "entries": [
+      {
+        "name": "Ontology-Constrained Neural Reasoning in Enterprise Agentic Systems (2026)",
+        "url": "https://arxiv.org/abs/2604.00555",
+        "en": "Role, domain and interaction ontologies for grounding agents.",
+        "zh": "用角色、领域和交互三层 ontology 约束 agent。"
+      },
+      {
+        "name": "Toward Pre-Deployment Assurance for Enterprise AI Agents (2026)",
+        "url": "https://arxiv.org/abs/2606.04037",
+        "en": "Ontology-grounded simulation to test agents before release.",
+        "zh": "上线前用基于 ontology 的仿真测试 agent。"
+      },
+      {
+        "name": "The Authority Resolution Framework (2026)",
+        "url": "https://arxiv.org/abs/2608.15832",
+        "en": "Machine-readable authority records that let an agent check whether it may act.",
+        "zh": "机器可读的权限记录，让 agent 判断自己能否行动。"
+      },
+      {
+        "name": "LLM-Driven Ontology Construction for Enterprise Knowledge Graphs (2026)",
+        "url": "https://arxiv.org/abs/2602.01276",
+        "en": "Generates ontologies from unstructured enterprise documents.",
+        "zh": "从非结构化企业文档生成 ontology。"
+      },
+      {
+        "name": "Unifying Ontology Construction and Semantic Alignment (2026)",
+        "url": "https://arxiv.org/abs/2604.09608",
+        "en": "One model that builds, aligns to and reasons over an ontology.",
+        "zh": "用一个模型完成 ontology 的构建、对齐和推理。"
+      },
+      {
+        "name": "Towards Automated Ontology Generation from Unstructured Text (2026)",
+        "url": "https://arxiv.org/abs/2604.23090",
+        "en": "Multi-agent approach, studied on insurance contracts.",
+        "zh": "多 agent 方法，以保险合同为研究对象。"
+      },
+      {
+        "name": "CQ4OE (2026)",
+        "url": "https://arxiv.org/abs/2609.26029",
+        "en": "Benchmark for generating ontologies from competency questions.",
+        "zh": "从能力问题生成 ontology 的评测。"
+      },
+      {
+        "name": "Ontology Generation using Large Language Models (2025)",
+        "url": "https://arxiv.org/abs/2503.05388",
+        "en": "Prompting techniques for drafting OWL from requirements.",
+        "zh": "根据需求起草 OWL 的提示方法。"
+      }
+    ]
+  },
+  {
+    "id": "learning",
+    "title": {
+      "en": "Learning",
+      "zh": "学习资料"
+    },
+    "entries": [
+      {
+        "name": "Ontology Development 101",
+        "url": "https://protege.stanford.edu/publications/ontology_development/ontology101.pdf",
+        "en": "Classic short guide to building a first ontology.",
+        "zh": "构建第一个 ontology 的经典短指南。"
+      },
+      {
+        "name": "Getting Started with Business Ontology",
+        "url": "https://www.snowflake.com/en/developers/guides/getting-started-with-business-ontology/",
+        "en": "Hands-on Snowflake guide.",
+        "zh": "Snowflake 动手教程。"
+      },
+      {
+        "name": "FDE knowledge base",
+        "url": "https://github.com/VanGong1999/FDE",
+        "en": "Chinese-language material on forward-deployed engineering, including ontology.",
+        "zh": "中文 FDE 知识库，包含 ontology 内容。"
+      },
+      {
+        "name": "Palantir Ontology Strategy",
+        "url": "https://github.com/Leading-AI-IO/palantir-ontology-strategy",
+        "en": "Open book on the strategy behind Foundry's ontology.",
+        "zh": "讲解 Foundry ontology 战略的开源书。"
+      }
+    ]
+  }
+]

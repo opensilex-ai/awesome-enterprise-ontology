@@ -1,0 +1,18 @@
+name: Suggest a resource
+description: Something useful is missing
+title: "Add: "
+body:
+  - type: input
+    id: link
+    attributes: {label: Link}
+    validations: {required: true}
+  - type: input
+    id: what
+    attributes: {label: "What does it do, in one sentence?"}
+    validations: {required: true}
+  - type: dropdown
+    id: affiliation
+    attributes:
+      label: Do you work on it?
+      options: ["No", "Yes"]
+    validations: {required: true}
