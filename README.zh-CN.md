@@ -91,6 +91,8 @@ GitHub 项目按 star 排序，更新于 2026-12-22。star 反映关注度，不
 - [foundry-ontology-open](https://github.com/cloudbadal007/foundry-ontology-open) ★127：独立的 Python 实现，仿 Foundry 式 ontology，支持导出 OWL 和 SHACL。
 - [Palantir OSDK for TypeScript](https://github.com/palantir/osdk-ts) ★127：基于 Foundry ontology 开发应用的客户端库。
 - [Palantir MCP](https://github.com/palantir/palantir-mcp) ★22：Palantir 官方 MCP server。
+- [qOntology](https://github.com/qiantongtech/qOntology)：面向企业治理的本体工程平台，基于语义网标准。
+- [SelfGraph](https://github.com/hydra-db/selfgraph)：面向 agent 的带版本上下文图谱，可搭配任意图数据库。
 
 ### 从数据构建 ontology
 
@@ -100,6 +102,7 @@ GitHub 项目按 star 排序，更新于 2026-12-22。star 反映关注度，不
 - [DeepOnto](https://github.com/KRR-Oxford/DeepOnto) ★335：用深度学习和语言模型做本体工程。
 - [OntoPOC](https://github.com/Longado/ontopoc) ★201：在团队数据和回答问题的 AI 之间设置人工确认关口。
 - [Meta Ontology Lean](https://github.com/gogoymh/meta-ontology-lean) ★89：用 Lean 证明器检查不同团队 ontology 之间的映射。
+- [OntoSmith](https://github.com/Dongbumlee/ontosmith)：从文档构建知识图谱，每条事实经过把关并可追溯证据。
 
 ### 语义层
 
@@ -158,6 +161,7 @@ GitHub 项目按 star 排序，更新于 2026-12-22。star 反映关注度，不
 - [pySHACL](https://github.com/RDFLib/pySHACL) ★388：Python 的 SHACL 校验器。
 - [ROBOT](https://github.com/ontodev/robot) ★341：自动化本体工作流的命令行工具。
 - [Owlready2](https://github.com/pwin/owlready2) ★230：Python 的面向本体编程。
+- [ohi](https://github.com/NeverBlink-OSS/ohi)：查找和下载 ontology，并校验、转换 LinkML schema 的命令行工具。
 
 ### 图数据库与推理
 
@@ -176,6 +180,8 @@ GitHub 项目按 star 排序，更新于 2026-12-22。star 反映关注度，不
 - [STATE-Bench](https://github.com/microsoft/STATE-Bench) ★117：微软出品，评测 agent 执行企业流程。
 - [Enterprise-Bench](https://github.com/devrev/enterprise-bench) ★105：DevRev 出品的企业 agent 开放评测。
 - [Unity Ontology Lab](https://github.com/Angel-Shresth/unity-ontology-lab)：小型独立测试：ontology 层能否改善 agent 的回答（尼泊尔语和英语）。
+- [AutoOntologyBench](https://github.com/VinyehShaw/AutoOntologyBench)：以任务为依据，评测 agent 的知识工程能力。
+- [NVIDIA Auto Ontology Eval](https://github.com/NVIDIA/auto-ontology-eval)：NVIDIA 出品的 text-to-SQL 评测工具。
 
 ### 论文
 

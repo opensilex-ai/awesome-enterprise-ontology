@@ -91,6 +91,8 @@ Repositories are sorted by stars, last refreshed 2026-12-22. Stars measure atten
 - [foundry-ontology-open](https://github.com/cloudbadal007/foundry-ontology-open) ★127 - Independent Python implementation of a Foundry-style ontology with OWL and SHACL export.
 - [Palantir OSDK for TypeScript](https://github.com/palantir/osdk-ts) ★127 - Client libraries for building applications on a Foundry ontology.
 - [Palantir MCP](https://github.com/palantir/palantir-mcp) ★22 - MCP server from Palantir.
+- [qOntology](https://github.com/qiantongtech/qOntology) - Ontology engineering platform for enterprise governance, built on semantic web standards. Chinese-language project.
+- [SelfGraph](https://github.com/hydra-db/selfgraph) - Versioned context graphs for agents, on any graph database.
 
 ### Building ontologies from data
 
@@ -100,6 +102,7 @@ Repositories are sorted by stars, last refreshed 2026-12-22. Stars measure atten
 - [DeepOnto](https://github.com/KRR-Oxford/DeepOnto) ★335 - Ontology engineering with deep learning and language models.
 - [OntoPOC](https://github.com/Longado/ontopoc) ★201 - Human confirmation gate between a team's data and the AI that answers from it.
 - [Meta Ontology Lean](https://github.com/gogoymh/meta-ontology-lean) ★89 - Checks mappings between different groups' ontologies with the Lean prover.
+- [OntoSmith](https://github.com/Dongbumlee/ontosmith) - Builds knowledge graphs from documents, with each fact gated and traceable to its evidence.
 
 ### Semantic layers
 
@@ -158,6 +161,7 @@ Repositories are sorted by stars, last refreshed 2026-12-22. Stars measure atten
 - [pySHACL](https://github.com/RDFLib/pySHACL) ★388 - SHACL validator for Python.
 - [ROBOT](https://github.com/ontodev/robot) ★341 - Command-line tool for automating ontology workflows.
 - [Owlready2](https://github.com/pwin/owlready2) ★230 - Ontology-oriented programming in Python.
+- [ohi](https://github.com/NeverBlink-OSS/ohi) - Command-line tool to find and download ontologies, and to validate and convert LinkML schemas.
 
 ### Graph databases and reasoners
 
@@ -176,6 +180,8 @@ Repositories are sorted by stars, last refreshed 2026-12-22. Stars measure atten
 - [STATE-Bench](https://github.com/microsoft/STATE-Bench) ★117 - Agents on enterprise workflows, from Microsoft.
 - [Enterprise-Bench](https://github.com/devrev/enterprise-bench) ★105 - Open benchmark for enterprise agents, from DevRev.
 - [Unity Ontology Lab](https://github.com/Angel-Shresth/unity-ontology-lab) - Small independent test of whether an ontology layer improves agent answers, in Nepali and English.
+- [AutoOntologyBench](https://github.com/VinyehShaw/AutoOntologyBench) - Task-grounded benchmark for agentic knowledge engineering.
+- [NVIDIA Auto Ontology Eval](https://github.com/NVIDIA/auto-ontology-eval) - Text-to-SQL evaluation toolkit, from NVIDIA.
 
 ### Papers
 

@@ -110,6 +110,18 @@
         "url": "https://github.com/palantir/palantir-mcp",
         "en": "MCP server from Palantir.",
         "zh": "Palantir 官方 MCP server。"
+      },
+      {
+        "name": "qOntology",
+        "url": "https://github.com/qiantongtech/qOntology",
+        "en": "Ontology engineering platform for enterprise governance, built on semantic web standards. Chinese-language project.",
+        "zh": "面向企业治理的本体工程平台，基于语义网标准。"
+      },
+      {
+        "name": "SelfGraph",
+        "url": "https://github.com/hydra-db/selfgraph",
+        "en": "Versioned context graphs for agents, on any graph database.",
+        "zh": "面向 agent 的带版本上下文图谱，可搭配任意图数据库。"
       }
     ]
   },
@@ -155,6 +167,12 @@
         "url": "https://github.com/gogoymh/meta-ontology-lean",
         "en": "Checks mappings between different groups' ontologies with the Lean prover.",
         "zh": "用 Lean 证明器检查不同团队 ontology 之间的映射。"
+      },
+      {
+        "name": "OntoSmith",
+        "url": "https://github.com/Dongbumlee/ontosmith",
+        "en": "Builds knowledge graphs from documents, with each fact gated and traceable to its evidence.",
+        "zh": "从文档构建知识图谱，每条事实经过把关并可追溯证据。"
       }
     ]
   },
@@ -440,6 +458,12 @@
         "url": "https://github.com/dgarijo/Widoco",
         "en": "Generates documentation pages for an ontology.",
         "zh": "为本体生成文档页面。"
+      },
+      {
+        "name": "ohi",
+        "url": "https://github.com/NeverBlink-OSS/ohi",
+        "en": "Command-line tool to find and download ontologies, and to validate and convert LinkML schemas.",
+        "zh": "查找和下载 ontology，并校验、转换 LinkML schema 的命令行工具。"
       }
     ]
   },
@@ -530,6 +554,18 @@
         "url": "https://github.com/Angel-Shresth/unity-ontology-lab",
         "en": "Small independent test of whether an ontology layer improves agent answers, in Nepali and English.",
         "zh": "小型独立测试：ontology 层能否改善 agent 的回答（尼泊尔语和英语）。"
+      },
+      {
+        "name": "AutoOntologyBench",
+        "url": "https://github.com/VinyehShaw/AutoOntologyBench",
+        "en": "Task-grounded benchmark for agentic knowledge engineering.",
+        "zh": "以任务为依据，评测 agent 的知识工程能力。"
+      },
+      {
+        "name": "NVIDIA Auto Ontology Eval",
+        "url": "https://github.com/NVIDIA/auto-ontology-eval",
+        "en": "Text-to-SQL evaluation toolkit, from NVIDIA.",
+        "zh": "NVIDIA 出品的 text-to-SQL 评测工具。"
       }
     ]
   },

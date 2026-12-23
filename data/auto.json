@@ -1,0 +1,190 @@
+{
+  "updated": "2026-12-22",
+  "repos": {
+    "NVIDIA/auto-ontology": {
+      "stars": 20765
+    },
+    "unitycatalog/unitycatalog": {
+      "stars": 4368
+    },
+    "semantica-agi/semantica": {
+      "stars": 15157
+    },
+    "deeplethe/utopia": {
+      "stars": 7947
+    },
+    "HelixDB/helix-foundry": {
+      "stars": 2794
+    },
+    "aws/context-ontology-accelerator": {
+      "stars": 1526
+    },
+    "databrickslabs/ontobricks": {
+      "stars": 680
+    },
+    "gogoymh/auto-ontology-mcp": {
+      "stars": 659
+    },
+    "gura105/operational-ontology": {
+      "stars": 241
+    },
+    "cloudbadal007/foundry-ontology-open": {
+      "stars": 127
+    },
+    "palantir/osdk-ts": {
+      "stars": 127
+    },
+    "palantir/palantir-mcp": {
+      "stars": 22
+    },
+    "gogoymh/ontology-anything": {
+      "stars": 1768
+    },
+    "ruc-datalab/EvoOntology": {
+      "stars": 1452
+    },
+    "monarch-initiative/ontogpt": {
+      "stars": 1134
+    },
+    "KRR-Oxford/DeepOnto": {
+      "stars": 335
+    },
+    "Longado/ontopoc": {
+      "stars": 201
+    },
+    "gogoymh/meta-ontology-lean": {
+      "stars": 89
+    },
+    "cube-js/cube": {
+      "stars": 21752
+    },
+    "dbt-labs/metricflow": {
+      "stars": 1957
+    },
+    "Canner/WrenAI": {
+      "stars": 18602
+    },
+    "deeplethe/ontology2sql": {
+      "stars": 49
+    },
+    "open-metadata/OpenMetadata": {
+      "stars": 16144
+    },
+    "datahub-project/datahub": {
+      "stars": 13151
+    },
+    "apache/atlas": {
+      "stars": 2172
+    },
+    "microsoft/graphrag": {
+      "stars": 37175
+    },
+    "getzep/graphiti": {
+      "stars": 33745
+    },
+    "topoteretes/cognee": {
+      "stars": 34128
+    },
+    "neo4j/neo4j-graphrag-python": {
+      "stars": 1356
+    },
+    "ontogr/agentic-graphrag": {
+      "stars": 210
+    },
+    "open-policy-agent/opa": {
+      "stars": 12612
+    },
+    "cedar-policy/cedar": {
+      "stars": 1974
+    },
+    "openfga/openfga": {
+      "stars": 6308
+    },
+    "archestra-ai/OpenAPPA": {
+      "stars": 1699
+    },
+    "apache/ossie": {
+      "stars": 3035
+    },
+    "semanticarts/gist": {
+      "stars": 254
+    },
+    "edmcouncil/fibo": {
+      "stars": 856
+    },
+    "BrickSchema/Brick": {
+      "stars": 421
+    },
+    "BFO-ontology/BFO-2020": {
+      "stars": 259
+    },
+    "schemaorg/schemaorg": {
+      "stars": 6347
+    },
+    "protegeproject/protege": {
+      "stars": 1700
+    },
+    "linkml/linkml": {
+      "stars": 748
+    },
+    "ontodev/robot": {
+      "stars": 341
+    },
+    "RDFLib/pySHACL": {
+      "stars": 388
+    },
+    "RDFLib/rdflib": {
+      "stars": 2583
+    },
+    "pwin/owlready2": {
+      "stars": 230
+    },
+    "dgarijo/Widoco": {
+      "stars": 412
+    },
+    "apache/jena": {
+      "stars": 1537
+    },
+    "eclipse-rdf4j/rdf4j": {
+      "stars": 430
+    },
+    "oxigraph/oxigraph": {
+      "stars": 2129
+    },
+    "ontop/ontop": {
+      "stars": 1077
+    },
+    "typedb/typedb": {
+      "stars": 4559
+    },
+    "terminusdb/terminusdb": {
+      "stars": 3507
+    },
+    "sierra-research/tau2-bench": {
+      "stars": 2669
+    },
+    "ServiceNow/WorkArena": {
+      "stars": 285
+    },
+    "kingdee/lingee-bench": {
+      "stars": 191
+    },
+    "microsoft/STATE-Bench": {
+      "stars": 117
+    },
+    "devrev/enterprise-bench": {
+      "stars": 105
+    },
+    "Angel-Shresth/unity-ontology-lab": {
+      "stars": 0
+    },
+    "VanGong1999/FDE": {
+      "stars": 551
+    },
+    "Leading-AI-IO/palantir-ontology-strategy": {
+      "stars": 272
+    }
+  },
+  "rising": [],
+  "papers": []
+}
