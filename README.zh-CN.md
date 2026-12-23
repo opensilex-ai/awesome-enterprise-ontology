@@ -68,7 +68,7 @@
 
 ## 完整列表
 
-GitHub 项目按 star 排序，更新于 2026-12-22。star 反映关注度，不代表质量。
+GitHub 项目按 star 排序，更新于 2026-12-23。star 反映关注度，不代表质量。
 
 ### 企业平台
 
@@ -81,12 +81,12 @@ GitHub 项目按 star 排序，更新于 2026-12-22。star 反映关注度，不
 
 - [NVIDIA Auto Ontology](https://github.com/NVIDIA/auto-ontology) ★20.8k：从 schema、元数据和查询历史起草 ontology，再提供给 agent。
 - [Semantica](https://github.com/semantica-agi/semantica) ★15.2k：图原生语义层，带决策记录、规则和 PROV-O 来源追溯。
-- [Utopia](https://github.com/deeplethe/utopia) ★7.9k：可自托管的企业世界模型，基于 PostgreSQL 上的双时态知识图谱。
+- [Utopia](https://github.com/deeplethe/utopia) ★8.0k：可自托管的企业世界模型，基于 PostgreSQL 上的双时态知识图谱。
 - [Unity Catalog](https://github.com/unitycatalog/unitycatalog) ★4.4k：面向数据与 AI 的开放目录。Unity Ontology 原型在 `ontology` 分支。
 - [Helix Foundry](https://github.com/HelixDB/helix-foundry) ★2.8k：把数据库、SaaS 和文档整合成一个 ontology，每条事实可追溯来源。
 - [Context Ontology Accelerator](https://github.com/aws/context-ontology-accelerator) ★1.5k：AWS 的语义上下文层，结合知识图谱、形式化 ontology 和规则。
-- [OntoBricks](https://github.com/databrickslabs/ontobricks) ★680：用 OWL、SHACL 和 R2RML 在 Databricks 表上构建知识图谱。
-- [Auto Ontology MCP](https://github.com/gogoymh/auto-ontology-mcp) ★659：独立开发的 MCP server，把 ontology 和事实存成可供助手查询的库。
+- [OntoBricks](https://github.com/databrickslabs/ontobricks) ★682：用 OWL、SHACL 和 R2RML 在 Databricks 表上构建知识图谱。
+- [Auto Ontology MCP](https://github.com/gogoymh/auto-ontology-mcp) ★661：独立开发的 MCP server，把 ontology 和事实存成可供助手查询的库。
 - [Operational Ontology](https://github.com/gura105/operational-ontology) ★241：极简可读的参考实现，写入必须经过 action，带审计和回写。
 - [foundry-ontology-open](https://github.com/cloudbadal007/foundry-ontology-open) ★127：独立的 Python 实现，仿 Foundry 式 ontology，支持导出 OWL 和 SHACL。
 - [Palantir OSDK for TypeScript](https://github.com/palantir/osdk-ts) ★127：基于 Foundry ontology 开发应用的客户端库。
@@ -99,7 +99,7 @@ GitHub 项目按 star 排序，更新于 2026-12-22。star 反映关注度，不
 - [Ontology Anything](https://github.com/gogoymh/ontology-anything) ★1.8k：从文档、表格、代码和音视频中抽取符合 schema 的 ontology，每条事实带来源。
 - [EvoOntology](https://github.com/ruc-datalab/EvoOntology) ★1.5k：以 Claude Code / Codex 插件形式，为数据 agent 建立并演化本体层。
 - [OntoGPT](https://github.com/monarch-initiative/ontogpt) ★1.1k：基于 LLM 的结构化知识抽取，包含 SPIRES 方法。
-- [DeepOnto](https://github.com/KRR-Oxford/DeepOnto) ★335：用深度学习和语言模型做本体工程。
+- [DeepOnto](https://github.com/KRR-Oxford/DeepOnto) ★336：用深度学习和语言模型做本体工程。
 - [OntoPOC](https://github.com/Longado/ontopoc) ★201：在团队数据和回答问题的 AI 之间设置人工确认关口。
 - [Meta Ontology Lean](https://github.com/gogoymh/meta-ontology-lean) ★89：用 Lean 证明器检查不同团队 ontology 之间的映射。
 - [OntoSmith](https://github.com/Dongbumlee/ontosmith)：从文档构建知识图谱，每条事实经过把关并可追溯证据。
@@ -113,7 +113,7 @@ GitHub 项目按 star 排序，更新于 2026-12-22。star 反映关注度，不
 
 ### 目录与元数据
 
-- [OpenMetadata](https://github.com/open-metadata/OpenMetadata) ★16.1k：元数据平台，含业务语义、血缘和 MCP server。
+- [OpenMetadata](https://github.com/open-metadata/OpenMetadata) ★16.2k：元数据平台，含业务语义、血缘和 MCP server。
 - [DataHub](https://github.com/datahub-project/datahub) ★13.2k：面向数据和 AI 的元数据与上下文平台。
 - [Apache Atlas](https://github.com/apache/atlas) ★2.2k：Hadoop 及其他平台的元数据管理与治理。
 
@@ -121,9 +121,9 @@ GitHub 项目按 star 排序，更新于 2026-12-22。star 反映关注度，不
 
 - [GraphRAG](https://github.com/microsoft/graphrag) ★37.2k：微软的图检索增强生成。
 - [Cognee](https://github.com/topoteretes/cognee) ★34.1k：基于图和向量的 agent 记忆。
-- [Graphiti](https://github.com/getzep/graphiti) ★33.7k：面向 agent 的实时知识图谱。
+- [Graphiti](https://github.com/getzep/graphiti) ★33.8k：面向 agent 的实时知识图谱。
 - [Neo4j GraphRAG for Python](https://github.com/neo4j/neo4j-graphrag-python) ★1.4k：Neo4j 的 GraphRAG 库。
-- [agentic-graphrag](https://github.com/ontogr/agentic-graphrag) ★210：连接企业知识、对话和决策轨迹的上下文图谱。
+- [agentic-graphrag](https://github.com/ontogr/agentic-graphrag) ★211：连接企业知识、对话和决策轨迹的上下文图谱。
 
 ### 策略与授权
 
@@ -147,18 +147,18 @@ GitHub 项目按 star 排序，更新于 2026-12-22。star 反映关注度，不
 ### 可复用的 ontology
 
 - [Schema.org](https://github.com/schemaorg/schemaorg) ★6.3k：组织、产品、订单和 action 的通用词汇。
-- [FIBO](https://github.com/edmcouncil/fibo) ★856：EDM Council 的金融行业业务本体。
+- [FIBO](https://github.com/edmcouncil/fibo) ★858：EDM Council 的金融行业业务本体。
 - [Brick](https://github.com/BrickSchema/Brick) ★421：楼宇及设备的元数据模型。
-- [BFO 2020](https://github.com/BFO-ontology/BFO-2020) ★259：基本形式本体，ISO/IEC 21838-2 的顶层本体。
+- [BFO 2020](https://github.com/BFO-ontology/BFO-2020) ★261：基本形式本体，ISO/IEC 21838-2 的顶层本体。
 - [gist](https://github.com/semanticarts/gist) ★254：Semantic Arts 出品，精简的企业上层本体。
 
 ### 建模与校验工具
 
 - [RDFLib](https://github.com/RDFLib/rdflib) ★2.6k：Python 的 RDF 库。
 - [Protégé](https://github.com/protegeproject/protege) ★1.7k：桌面本体编辑器。
-- [LinkML](https://github.com/linkml/linkml) ★748：用 YAML 建模，再生成 JSON Schema、OWL、SHACL 和 Pydantic。
+- [LinkML](https://github.com/linkml/linkml) ★752：用 YAML 建模，再生成 JSON Schema、OWL、SHACL 和 Pydantic。
 - [WIDOCO](https://github.com/dgarijo/Widoco) ★412：为本体生成文档页面。
-- [pySHACL](https://github.com/RDFLib/pySHACL) ★388：Python 的 SHACL 校验器。
+- [pySHACL](https://github.com/RDFLib/pySHACL) ★389：Python 的 SHACL 校验器。
 - [ROBOT](https://github.com/ontodev/robot) ★341：自动化本体工作流的命令行工具。
 - [Owlready2](https://github.com/pwin/owlready2) ★230：Python 的面向本体编程。
 - [ohi](https://github.com/NeverBlink-OSS/ohi)：查找和下载 ontology，并校验、转换 LinkML schema 的命令行工具。
@@ -198,7 +198,7 @@ GitHub 项目按 star 排序，更新于 2026-12-22。star 反映关注度，不
 
 - [Ontology Development 101](https://protege.stanford.edu/publications/ontology_development/ontology101.pdf)：构建第一个 ontology 的经典短指南。
 - [Getting Started with Business Ontology](https://www.snowflake.com/en/developers/guides/getting-started-with-business-ontology/)：Snowflake 动手教程。
-- [FDE knowledge base](https://github.com/VanGong1999/FDE) ★551：中文 FDE 知识库，包含 ontology 内容。
+- [FDE knowledge base](https://github.com/VanGong1999/FDE) ★555：中文 FDE 知识库，包含 ontology 内容。
 - [Palantir Ontology Strategy](https://github.com/Leading-AI-IO/palantir-ontology-strategy) ★272：讲解 Foundry ontology 战略的开源书。
 
 ## 参与贡献

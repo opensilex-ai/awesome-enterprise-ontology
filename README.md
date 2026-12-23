@@ -68,7 +68,7 @@ Read from public documentation in December 2026, not tested hands-on. Found a mi
 
 ## The list
 
-Repositories are sorted by stars, last refreshed 2026-12-22. Stars measure attention, not quality.
+Repositories are sorted by stars, last refreshed 2026-12-23. Stars measure attention, not quality.
 
 ### Enterprise platforms
 
@@ -81,12 +81,12 @@ Repositories are sorted by stars, last refreshed 2026-12-22. Stars measure atten
 
 - [NVIDIA Auto Ontology](https://github.com/NVIDIA/auto-ontology) ★20.8k - Drafts an ontology from schemas, metadata and query history, then serves it to agents.
 - [Semantica](https://github.com/semantica-agi/semantica) ★15.2k - Graph-native semantic layer with decision records, rules and PROV-O provenance.
-- [Utopia](https://github.com/deeplethe/utopia) ★7.9k - Self-hosted enterprise world model on a bitemporal knowledge graph in PostgreSQL.
+- [Utopia](https://github.com/deeplethe/utopia) ★8.0k - Self-hosted enterprise world model on a bitemporal knowledge graph in PostgreSQL.
 - [Unity Catalog](https://github.com/unitycatalog/unitycatalog) ★4.4k - Open catalog for data and AI. The Unity Ontology prototype is on its `ontology` branch.
 - [Helix Foundry](https://github.com/HelixDB/helix-foundry) ★2.8k - Turns databases, SaaS tools and documents into one ontology, with each fact traced to its source.
 - [Context Ontology Accelerator](https://github.com/aws/context-ontology-accelerator) ★1.5k - Semantic context layer from AWS combining knowledge graphs, formal ontologies and rules.
-- [OntoBricks](https://github.com/databrickslabs/ontobricks) ★680 - Builds knowledge graphs over Databricks tables with OWL, SHACL and R2RML.
-- [Auto Ontology MCP](https://github.com/gogoymh/auto-ontology-mcp) ★659 - Independent MCP server that keeps ontologies and facts in a store assistants can query.
+- [OntoBricks](https://github.com/databrickslabs/ontobricks) ★682 - Builds knowledge graphs over Databricks tables with OWL, SHACL and R2RML.
+- [Auto Ontology MCP](https://github.com/gogoymh/auto-ontology-mcp) ★661 - Independent MCP server that keeps ontologies and facts in a store assistants can query.
 - [Operational Ontology](https://github.com/gura105/operational-ontology) ★241 - Minimal, readable reference implementation with action-gated writes, audit and write-back.
 - [foundry-ontology-open](https://github.com/cloudbadal007/foundry-ontology-open) ★127 - Independent Python implementation of a Foundry-style ontology with OWL and SHACL export.
 - [Palantir OSDK for TypeScript](https://github.com/palantir/osdk-ts) ★127 - Client libraries for building applications on a Foundry ontology.
@@ -99,7 +99,7 @@ Repositories are sorted by stars, last refreshed 2026-12-22. Stars measure atten
 - [Ontology Anything](https://github.com/gogoymh/ontology-anything) ★1.8k - Extracts a schema-grounded ontology from documents, tables, code and media, with a source for every fact.
 - [EvoOntology](https://github.com/ruc-datalab/EvoOntology) ★1.5k - Builds and evolves an ontology layer for data agents, as a Claude Code and Codex plugin.
 - [OntoGPT](https://github.com/monarch-initiative/ontogpt) ★1.1k - LLM-based extraction of structured knowledge, including the SPIRES method.
-- [DeepOnto](https://github.com/KRR-Oxford/DeepOnto) ★335 - Ontology engineering with deep learning and language models.
+- [DeepOnto](https://github.com/KRR-Oxford/DeepOnto) ★336 - Ontology engineering with deep learning and language models.
 - [OntoPOC](https://github.com/Longado/ontopoc) ★201 - Human confirmation gate between a team's data and the AI that answers from it.
 - [Meta Ontology Lean](https://github.com/gogoymh/meta-ontology-lean) ★89 - Checks mappings between different groups' ontologies with the Lean prover.
 - [OntoSmith](https://github.com/Dongbumlee/ontosmith) - Builds knowledge graphs from documents, with each fact gated and traceable to its evidence.
@@ -113,7 +113,7 @@ Repositories are sorted by stars, last refreshed 2026-12-22. Stars measure atten
 
 ### Catalogs and metadata
 
-- [OpenMetadata](https://github.com/open-metadata/OpenMetadata) ★16.1k - Metadata platform with business semantics, lineage and an MCP server.
+- [OpenMetadata](https://github.com/open-metadata/OpenMetadata) ★16.2k - Metadata platform with business semantics, lineage and an MCP server.
 - [DataHub](https://github.com/datahub-project/datahub) ★13.2k - Metadata and context platform for data and AI.
 - [Apache Atlas](https://github.com/apache/atlas) ★2.2k - Metadata management and governance for Hadoop and beyond.
 
@@ -121,9 +121,9 @@ Repositories are sorted by stars, last refreshed 2026-12-22. Stars measure atten
 
 - [GraphRAG](https://github.com/microsoft/graphrag) ★37.2k - Graph-based retrieval-augmented generation from Microsoft.
 - [Cognee](https://github.com/topoteretes/cognee) ★34.1k - Agent memory backed by graphs and vectors.
-- [Graphiti](https://github.com/getzep/graphiti) ★33.7k - Real-time knowledge graphs for agents.
+- [Graphiti](https://github.com/getzep/graphiti) ★33.8k - Real-time knowledge graphs for agents.
 - [Neo4j GraphRAG for Python](https://github.com/neo4j/neo4j-graphrag-python) ★1.4k - GraphRAG library for Neo4j.
-- [agentic-graphrag](https://github.com/ontogr/agentic-graphrag) ★210 - Context graphs that link enterprise knowledge, conversations and decision traces.
+- [agentic-graphrag](https://github.com/ontogr/agentic-graphrag) ★211 - Context graphs that link enterprise knowledge, conversations and decision traces.
 
 ### Policy and authorization
 
@@ -147,18 +147,18 @@ Repositories are sorted by stars, last refreshed 2026-12-22. Stars measure atten
 ### Reusable ontologies
 
 - [Schema.org](https://github.com/schemaorg/schemaorg) ★6.3k - Shared vocabulary for organizations, products, orders and actions.
-- [FIBO](https://github.com/edmcouncil/fibo) ★856 - Financial Industry Business Ontology, from the EDM Council.
+- [FIBO](https://github.com/edmcouncil/fibo) ★858 - Financial Industry Business Ontology, from the EDM Council.
 - [Brick](https://github.com/BrickSchema/Brick) ★421 - Metadata schema for buildings and their equipment.
-- [BFO 2020](https://github.com/BFO-ontology/BFO-2020) ★259 - Basic Formal Ontology, the top-level ontology in ISO/IEC 21838-2.
+- [BFO 2020](https://github.com/BFO-ontology/BFO-2020) ★261 - Basic Formal Ontology, the top-level ontology in ISO/IEC 21838-2.
 - [gist](https://github.com/semanticarts/gist) ★254 - Compact upper ontology for enterprises, from Semantic Arts.
 
 ### Modeling and validation tools
 
 - [RDFLib](https://github.com/RDFLib/rdflib) ★2.6k - Python library for RDF.
 - [Protégé](https://github.com/protegeproject/protege) ★1.7k - Desktop ontology editor.
-- [LinkML](https://github.com/linkml/linkml) ★748 - Model in YAML, then generate JSON Schema, OWL, SHACL and Pydantic.
+- [LinkML](https://github.com/linkml/linkml) ★752 - Model in YAML, then generate JSON Schema, OWL, SHACL and Pydantic.
 - [WIDOCO](https://github.com/dgarijo/Widoco) ★412 - Generates documentation pages for an ontology.
-- [pySHACL](https://github.com/RDFLib/pySHACL) ★388 - SHACL validator for Python.
+- [pySHACL](https://github.com/RDFLib/pySHACL) ★389 - SHACL validator for Python.
 - [ROBOT](https://github.com/ontodev/robot) ★341 - Command-line tool for automating ontology workflows.
 - [Owlready2](https://github.com/pwin/owlready2) ★230 - Ontology-oriented programming in Python.
 - [ohi](https://github.com/NeverBlink-OSS/ohi) - Command-line tool to find and download ontologies, and to validate and convert LinkML schemas.
@@ -198,7 +198,7 @@ Repositories are sorted by stars, last refreshed 2026-12-22. Stars measure atten
 
 - [Ontology Development 101](https://protege.stanford.edu/publications/ontology_development/ontology101.pdf) - Classic short guide to building a first ontology.
 - [Getting Started with Business Ontology](https://www.snowflake.com/en/developers/guides/getting-started-with-business-ontology/) - Hands-on Snowflake guide.
-- [FDE knowledge base](https://github.com/VanGong1999/FDE) ★551 - Chinese-language material on forward-deployed engineering, including ontology.
+- [FDE knowledge base](https://github.com/VanGong1999/FDE) ★555 - Chinese-language material on forward-deployed engineering, including ontology.
 - [Palantir Ontology Strategy](https://github.com/Leading-AI-IO/palantir-ontology-strategy) ★272 - Open book on the strategy behind Foundry's ontology.
 
 ## Contributing
