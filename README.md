@@ -75,11 +75,10 @@ Picked by a script every day and **not reviewed**: ontology projects under six m
 | Repository | Stars | Created |
 |---|---|---|
 | [yuezhiai/jonex](https://github.com/yuezhiai/jonex) | 2.3k | 2026-07-19 |
-| [Clearailhc/clearai-dsh](https://github.com/Clearailhc/clearai-dsh) | 646 | 2026-09-12 |
+| [sharptoolbox/ontology-driven-dev](https://github.com/sharptoolbox/ontology-driven-dev) | 616 | 2026-08-30 |
 | [FengZhenfei/carrel](https://github.com/FengZhenfei/carrel) | 466 | 2026-09-28 |
-| [wynneceles/ai-boot-animations](https://github.com/wynneceles/ai-boot-animations) | 341 | 2026-11-17 |
-| [MoSunDay/opencoder](https://github.com/MoSunDay/opencoder) | 271 | 2026-07-04 |
-| [xyaz1313/xyskill](https://github.com/xyaz1313/xyskill) | 147 | 2026-08-22 |
+| [NingyuSUN/bioai-evidence-validator](https://github.com/NingyuSUN/bioai-evidence-validator) | 148 | 2026-09-17 |
+| [jesstalisman-ia/intentional-arrangement-skos](https://github.com/jesstalisman-ia/intentional-arrangement-skos) | 126 | 2026-08-06 |
 
 ## Latest papers
 
