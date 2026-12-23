@@ -70,7 +70,7 @@ Read from public documentation in December 2026, not tested hands-on. Found a mi
 
 ## New and rising
 
-Picked by a script every day and **not reviewed**: ontology projects under six months old, outside the list below. Check a repository before you run its code.
+Picked by a script twice a week and **not reviewed**: ontology projects under six months old, outside the list below. Check a repository before you run its code.
 
 | Repository | Stars | Created |
 |---|---|---|

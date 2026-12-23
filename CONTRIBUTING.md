@@ -27,7 +27,7 @@ Link to the vendor documentation that supports the change. ➖ means we did not 
 
 ## The automatic sections
 
-"New and rising" and "Latest papers" are filled in every day by `scripts/refresh.py`. The filters are at the top of that file. To remove something that does not belong, add it to `data/ignore.json`. To promote a rising project, add it to `data/entries.json`.
+"New and rising" and "Latest papers" are filled in twice a week by `scripts/refresh.py`. The filters are at the top of that file. To remove something that does not belong, add it to `data/ignore.json`. To promote a rising project, add it to `data/entries.json`.
 
 ## Disclosure
 

@@ -11,7 +11,7 @@ TEXT = {
         file="README.md", contents="Contents", list="The list",
         note="Repositories are sorted by stars, last refreshed {date}. Stars measure attention, not quality.",
         rising="New and rising",
-        rising_note="Picked by a script every day and **not reviewed**: ontology projects under six months old, "
+        rising_note="Picked by a script twice a week and **not reviewed**: ontology projects under six months old, "
                     "outside the list below. Check a repository before you run its code.",
         rising_head="| Repository | Stars | Created |", papers="Latest papers",
         papers_note="The newest arXiv papers with ontology in the title that mention agents or enterprises. Also picked by script.",
@@ -25,7 +25,7 @@ TEXT = {
         file="README.zh-CN.md", contents="目录", list="完整列表",
         note="GitHub 项目按 star 排序，更新于 {date}。star 反映关注度，不代表质量。",
         rising="新锐项目",
-        rising_note="由脚本每天自动挑选，**未经人工审核**：创建不到六个月、尚未收入下方列表的 ontology 项目。运行代码前请自行检查。",
+        rising_note="由脚本每周两次自动挑选，**未经人工审核**：创建不到六个月、尚未收入下方列表的 ontology 项目。运行代码前请自行检查。",
         rising_head="| 仓库 | Star | 创建日期 |", papers="最新论文",
         papers_note="arXiv 上标题含 ontology、且提到 agent 或企业的最新论文，同样由脚本挑选。",
         archived="已归档", contributing="参与贡献",
