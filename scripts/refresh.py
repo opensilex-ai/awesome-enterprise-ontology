@@ -20,11 +20,13 @@ ARXIV = os.environ.get("ARXIV_API_URL", "https://export.arxiv.org/api/query")
 REPO = re.compile(r"^https://github\.com/([^/]+/[^/#]+)$")
 TODAY = datetime.datetime.now(datetime.timezone.utc).date()
 
-# Rising projects. Stars can be bought, so a repository also needs forks, some age and an on-topic description.
+# Rising projects. Stars can be bought, so a repository also needs forks and some age.
+# It must call itself an ontology project in its name or topics: a mention in the description is not enough,
+# because the Chinese word for ontology also means "the thing itself".
 MAX_AGE_DAYS, MIN_AGE_DAYS = 180, 14
 MIN_STARS, MIN_FORKS, MIN_FORK_RATIO, MAX_RISING = 100, 10, 0.02, 10
-ON_TOPIC = re.compile(r"ontolog|本体|semantic layer|knowledge graph|知识图谱", re.I)
-ABOUT_AGENTS = re.compile(r"\bagents?\b|agentic|\bLLMs?\b|\bAI\b|enterprise|企业|智能体|\bMCP\b|\bRAG\b|governance|治理", re.I)
+ON_TOPIC = re.compile(r"ontolog(y|ies)", re.I)
+ABOUT_AGENTS = re.compile(r"\bagents?\b|agentic|\bLLMs?\b|\bAI\b|enterprise|企业|业务|智能体|\bClaude\b|\bCodex\b|\bMCP\b|\bRAG\b|governance|治理", re.I)
 SPAM = re.compile(r"crack|keygen|activat(or|ion)|free download|portable|windows[- ]?1[01]|\bcheat|airdrop", re.I)
 MAX_PAPERS = 8
 
@@ -76,21 +78,22 @@ def refresh_repos(listed, old):
 
 def is_rising(repo):
     text = f"{repo['name']} {repo['description'] or ''}"
+    topics = " ".join(repo.get("topics", []))
     age = (TODAY - datetime.date.fromisoformat(repo["created_at"][:10])).days
     return (
         MIN_AGE_DAYS <= age <= MAX_AGE_DAYS
         and repo["stargazers_count"] >= MIN_STARS
         and repo["forks_count"] >= max(MIN_FORKS, MIN_FORK_RATIO * repo["stargazers_count"])
         and not repo["archived"] and not repo["fork"]
-        and bool(ON_TOPIC.search(text)) and bool(ABOUT_AGENTS.search(text))
-        and not SPAM.search(f"{text} {' '.join(repo.get('topics', []))}")
+        and bool(ON_TOPIC.search(f"{repo['name']} {topics}")) and bool(ABOUT_AGENTS.search(text))
+        and not SPAM.search(f"{text} {topics}")
     )
 
 
 def find_rising(skip):
     since = (TODAY - datetime.timedelta(days=MAX_AGE_DAYS)).isoformat()
     found = {}
-    for q in ("topic:ontology", "ontology in:name,description", "本体 in:description"):
+    for q in ("topic:ontology", "ontology in:name"):
         query = urllib.parse.urlencode({
             "q": f"{q} stars:>={MIN_STARS} created:>={since}", "sort": "stars", "per_page": 100})
         for repo in github(f"search/repositories?{query}")["items"]:
