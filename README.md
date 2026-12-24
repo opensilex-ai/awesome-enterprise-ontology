@@ -75,8 +75,8 @@ Picked by a script twice a week and **not reviewed**: ontology projects under si
 | Repository | Stars | Created |
 |---|---|---|
 | [yuezhiai/jonex](https://github.com/yuezhiai/jonex) | 2.3k | 2026-07-19 |
-| [sharptoolbox/ontology-driven-dev](https://github.com/sharptoolbox/ontology-driven-dev) | 616 | 2026-08-30 |
-| [FengZhenfei/carrel](https://github.com/FengZhenfei/carrel) | 466 | 2026-09-28 |
+| [sharptoolbox/ontology-driven-dev](https://github.com/sharptoolbox/ontology-driven-dev) | 619 | 2026-08-30 |
+| [FengZhenfei/carrel](https://github.com/FengZhenfei/carrel) | 430 | 2026-09-28 |
 | [NingyuSUN/bioai-evidence-validator](https://github.com/NingyuSUN/bioai-evidence-validator) | 148 | 2026-09-17 |
 | [jesstalisman-ia/intentional-arrangement-skos](https://github.com/jesstalisman-ia/intentional-arrangement-skos) | 126 | 2026-08-06 |
 
@@ -84,6 +84,7 @@ Picked by a script twice a week and **not reviewed**: ontology projects under si
 
 The newest arXiv papers with ontology in the title that mention agents or enterprises. Also picked by script.
 
+- 2026-12-22 [maPO-Exec: An Execution Ontology for Efficient Multi-Agent Plan Execution and Fault Diagnosis](https://arxiv.org/abs/2612.38064)
 - 2026-12-21 [OGen: Ontology-Grounded Generative UI in Enterprise Design Systems via Knowledge Graphs](https://arxiv.org/abs/2612.34248)
 - 2026-12-16 [An Ontology-Guided Policy Compiler for Verifiable Agentic Security Operations](https://arxiv.org/abs/2612.26294)
 - 2026-12-16 [FinDO: A Point-in-Time Financial Decision Ontology for Quantitative Research Agents](https://arxiv.org/abs/2612.25869)
@@ -91,11 +92,10 @@ The newest arXiv papers with ontology in the title that mention agents or enterp
 - 2026-12-11 [How Humans Could Tame AI Agents: Contract-Based, Ontology-Grounded and Verifiable Governance of LLM Agents](https://arxiv.org/abs/2612.18321)
 - 2026-12-11 [Ontology-Driven Agents for Industrial Asset Operations](https://arxiv.org/abs/2612.18004)
 - 2026-12-08 [Living, Governed Agent Memory in PostgreSQL (post-graph-rag) - Continuous-Time Decaying Signals, Concept Overlays, and Self-Auditing Ontologies](https://arxiv.org/abs/2612.14093)
-- 2026-12-07 [Rethinking Tabular Foundation Models for Decision Making with Enterprise Data: Ontology Renormalization for Transferable Representations](https://arxiv.org/abs/2612.11450)
 
 ## The list
 
-Repositories are sorted by stars, last refreshed 2026-12-23. Stars measure attention, not quality.
+Repositories are sorted by stars, last refreshed 2026-12-24. Stars measure attention, not quality.
 
 ### Enterprise platforms
 
@@ -106,30 +106,30 @@ Repositories are sorted by stars, last refreshed 2026-12-23. Stars measure atten
 
 ### Open source ontology and context layers
 
-- [NVIDIA Auto Ontology](https://github.com/NVIDIA/auto-ontology) ★20.8k - Drafts an ontology from schemas, metadata and query history, then serves it to agents.
+- [NVIDIA Auto Ontology](https://github.com/NVIDIA/auto-ontology) ★20.9k - Drafts an ontology from schemas, metadata and query history, then serves it to agents.
 - [Semantica](https://github.com/semantica-agi/semantica) ★15.2k - Graph-native semantic layer with decision records, rules and PROV-O provenance.
-- [Utopia](https://github.com/deeplethe/utopia) ★8.0k - Self-hosted enterprise world model on a bitemporal knowledge graph in PostgreSQL.
+- [Utopia](https://github.com/deeplethe/utopia) ★7.2k - Self-hosted enterprise world model on a bitemporal knowledge graph in PostgreSQL.
 - [Unity Catalog](https://github.com/unitycatalog/unitycatalog) ★4.4k - Open catalog for data and AI. The Unity Ontology prototype is on its `ontology` branch.
 - [Helix Foundry](https://github.com/HelixDB/helix-foundry) ★2.8k - Turns databases, SaaS tools and documents into one ontology, with each fact traced to its source.
 - [Context Ontology Accelerator](https://github.com/aws/context-ontology-accelerator) ★1.5k - Semantic context layer from AWS combining knowledge graphs, formal ontologies and rules.
-- [OntoBricks](https://github.com/databrickslabs/ontobricks) ★682 - Builds knowledge graphs over Databricks tables with OWL, SHACL and R2RML.
-- [Auto Ontology MCP](https://github.com/gogoymh/auto-ontology-mcp) ★661 - Independent MCP server that keeps ontologies and facts in a store assistants can query.
-- [qOntology](https://github.com/qiantongtech/qOntology) ★584 - Ontology engineering platform for enterprise governance, built on semantic web standards. Chinese-language project.
+- [OntoBricks](https://github.com/databrickslabs/ontobricks) ★684 - Builds knowledge graphs over Databricks tables with OWL, SHACL and R2RML.
+- [Auto Ontology MCP](https://github.com/gogoymh/auto-ontology-mcp) ★666 - Independent MCP server that keeps ontologies and facts in a store assistants can query.
+- [qOntology](https://github.com/qiantongtech/qOntology) ★580 - Ontology engineering platform for enterprise governance, built on semantic web standards. Chinese-language project.
 - [SelfGraph](https://github.com/hydra-db/selfgraph) ★388 - Versioned context graphs for agents, on any graph database.
 - [Operational Ontology](https://github.com/gura105/operational-ontology) ★241 - Minimal, readable reference implementation with action-gated writes, audit and write-back.
+- [Palantir OSDK for TypeScript](https://github.com/palantir/osdk-ts) ★130 - Client libraries for building applications on a Foundry ontology.
 - [foundry-ontology-open](https://github.com/cloudbadal007/foundry-ontology-open) ★127 - Independent Python implementation of a Foundry-style ontology with OWL and SHACL export.
-- [Palantir OSDK for TypeScript](https://github.com/palantir/osdk-ts) ★127 - Client libraries for building applications on a Foundry ontology.
 - [Palantir MCP](https://github.com/palantir/palantir-mcp) ★22 - MCP server from Palantir.
 
 ### Building ontologies from data
 
-- [Ontology Anything](https://github.com/gogoymh/ontology-anything) ★1.8k - Extracts a schema-grounded ontology from documents, tables, code and media, with a source for every fact.
+- [Ontology Anything](https://github.com/gogoymh/ontology-anything) ★1.9k - Extracts a schema-grounded ontology from documents, tables, code and media, with a source for every fact.
 - [EvoOntology](https://github.com/ruc-datalab/EvoOntology) ★1.5k - Builds and evolves an ontology layer for data agents, as a Claude Code and Codex plugin.
 - [OntoGPT](https://github.com/monarch-initiative/ontogpt) ★1.1k - LLM-based extraction of structured knowledge, including the SPIRES method.
 - [DeepOnto](https://github.com/KRR-Oxford/DeepOnto) ★336 - Ontology engineering with deep learning and language models.
 - [OntoSmith](https://github.com/Dongbumlee/ontosmith) ★326 - Builds knowledge graphs from documents, with each fact gated and traceable to its evidence.
 - [OntoPOC](https://github.com/Longado/ontopoc) ★201 - Human confirmation gate between a team's data and the AI that answers from it.
-- [Meta Ontology Lean](https://github.com/gogoymh/meta-ontology-lean) ★91 - Checks mappings between different groups' ontologies with the Lean prover.
+- [Meta Ontology Lean](https://github.com/gogoymh/meta-ontology-lean) ★93 - Checks mappings between different groups' ontologies with the Lean prover.
 
 ### Semantic layers
 
@@ -147,8 +147,8 @@ Repositories are sorted by stars, last refreshed 2026-12-23. Stars measure atten
 ### Knowledge graphs for agents
 
 - [GraphRAG](https://github.com/microsoft/graphrag) ★37.2k - Graph-based retrieval-augmented generation from Microsoft.
-- [Cognee](https://github.com/topoteretes/cognee) ★34.1k - Agent memory backed by graphs and vectors.
-- [Graphiti](https://github.com/getzep/graphiti) ★33.8k - Real-time knowledge graphs for agents.
+- [Cognee](https://github.com/topoteretes/cognee) ★34.2k - Agent memory backed by graphs and vectors.
+- [Graphiti](https://github.com/getzep/graphiti) ★33.9k - Real-time knowledge graphs for agents.
 - [Neo4j GraphRAG for Python](https://github.com/neo4j/neo4j-graphrag-python) ★1.4k - GraphRAG library for Neo4j.
 - [agentic-graphrag](https://github.com/ontogr/agentic-graphrag) ★211 - Context graphs that link enterprise knowledge, conversations and decision traces.
 
@@ -176,19 +176,19 @@ Repositories are sorted by stars, last refreshed 2026-12-23. Stars measure atten
 - [Schema.org](https://github.com/schemaorg/schemaorg) ★6.3k - Shared vocabulary for organizations, products, orders and actions.
 - [FIBO](https://github.com/edmcouncil/fibo) ★858 - Financial Industry Business Ontology, from the EDM Council.
 - [Brick](https://github.com/BrickSchema/Brick) ★421 - Metadata schema for buildings and their equipment.
-- [BFO 2020](https://github.com/BFO-ontology/BFO-2020) ★261 - Basic Formal Ontology, the top-level ontology in ISO/IEC 21838-2.
+- [BFO 2020](https://github.com/BFO-ontology/BFO-2020) ★262 - Basic Formal Ontology, the top-level ontology in ISO/IEC 21838-2.
 - [gist](https://github.com/semanticarts/gist) ★254 - Compact upper ontology for enterprises, from Semantic Arts.
 
 ### Modeling and validation tools
 
 - [RDFLib](https://github.com/RDFLib/rdflib) ★2.6k - Python library for RDF.
 - [Protégé](https://github.com/protegeproject/protege) ★1.7k - Desktop ontology editor.
-- [LinkML](https://github.com/linkml/linkml) ★752 - Model in YAML, then generate JSON Schema, OWL, SHACL and Pydantic.
+- [LinkML](https://github.com/linkml/linkml) ★755 - Model in YAML, then generate JSON Schema, OWL, SHACL and Pydantic.
 - [WIDOCO](https://github.com/dgarijo/Widoco) ★412 - Generates documentation pages for an ontology.
 - [pySHACL](https://github.com/RDFLib/pySHACL) ★389 - SHACL validator for Python.
 - [ROBOT](https://github.com/ontodev/robot) ★341 - Command-line tool for automating ontology workflows.
 - [Owlready2](https://github.com/pwin/owlready2) ★231 - Ontology-oriented programming in Python.
-- [ohi](https://github.com/NeverBlink-OSS/ohi) ★154 - Command-line tool to find and download ontologies, and to validate and convert LinkML schemas.
+- [ohi](https://github.com/NeverBlink-OSS/ohi) ★161 - Command-line tool to find and download ontologies, and to validate and convert LinkML schemas.
 
 ### Graph databases and reasoners
 
@@ -203,11 +203,11 @@ Repositories are sorted by stars, last refreshed 2026-12-23. Stars measure atten
 
 - [tau2-bench](https://github.com/sierra-research/tau2-bench) ★2.7k - Agents using tools with users in real-world domains.
 - [WorkArena](https://github.com/ServiceNow/WorkArena) ★285 - Web agents on common knowledge-work tasks, from ServiceNow.
-- [NVIDIA Auto Ontology Eval](https://github.com/NVIDIA/auto-ontology-eval) ★267 - Text-to-SQL evaluation toolkit, from NVIDIA.
+- [NVIDIA Auto Ontology Eval](https://github.com/NVIDIA/auto-ontology-eval) ★269 - Text-to-SQL evaluation toolkit, from NVIDIA.
 - [Lingee-Bench](https://github.com/kingdee/lingee-bench) ★191 - Business outcomes in finance, supply chain and manufacturing systems, from Kingdee.
 - [AutoOntologyBench](https://github.com/VinyehShaw/AutoOntologyBench) ★136 - Task-grounded benchmark for agentic knowledge engineering.
 - [STATE-Bench](https://github.com/microsoft/STATE-Bench) ★117 - Agents on enterprise workflows, from Microsoft.
-- [Enterprise-Bench](https://github.com/devrev/enterprise-bench) ★105 - Open benchmark for enterprise agents, from DevRev.
+- [Enterprise-Bench](https://github.com/devrev/enterprise-bench) ★106 - Open benchmark for enterprise agents, from DevRev.
 - [Unity Ontology Lab](https://github.com/Angel-Shresth/unity-ontology-lab) - Small independent test of whether an ontology layer improves agent answers, in Nepali and English.
 
 ### Papers
@@ -225,7 +225,7 @@ Repositories are sorted by stars, last refreshed 2026-12-23. Stars measure atten
 
 - [Ontology Development 101](https://protege.stanford.edu/publications/ontology_development/ontology101.pdf) - Classic short guide to building a first ontology.
 - [Getting Started with Business Ontology](https://www.snowflake.com/en/developers/guides/getting-started-with-business-ontology/) - Hands-on Snowflake guide.
-- [FDE knowledge base](https://github.com/VanGong1999/FDE) ★555 - Chinese-language material on forward-deployed engineering, including ontology.
+- [FDE knowledge base](https://github.com/VanGong1999/FDE) ★558 - Chinese-language material on forward-deployed engineering, including ontology.
 - [Palantir Ontology Strategy](https://github.com/Leading-AI-IO/palantir-ontology-strategy) ★272 - Open book on the strategy behind Foundry's ontology.
 
 ## Contributing
