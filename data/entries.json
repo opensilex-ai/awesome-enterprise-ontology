@@ -122,6 +122,12 @@
         "url": "https://github.com/hydra-db/selfgraph",
         "en": "Versioned context graphs for agents, on any graph database.",
         "zh": "面向 agent 的带版本上下文图谱，可搭配任意图数据库。"
+      },
+      {
+        "name": "OpenOntologyAgent",
+        "url": "https://github.com/OntoForgeLab/OpenOntologyAgent",
+        "en": "Agents build interactive web apps from a versioned business ontology and check the results against its rules.",
+        "zh": "多个智能体基于同一版本的业务本体生成交互式网页应用，并按本体中的规则核验业务结果。"
       }
     ]
   },
