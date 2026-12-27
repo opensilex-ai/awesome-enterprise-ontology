@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "repos": {
     "NVIDIA/auto-ontology": {
-      "stars": 20912
+      "stars": 21041
     },
     "unitycatalog/unitycatalog": {
-      "stars": 4424
+      "stars": 4463
     },
     "semantica-agi/semantica": {
-      "stars": 15172
+      "stars": 15188
     },
     "deeplethe/utopia": {
-      "stars": 7159
+      "stars": 7574
     },
     "HelixDB/helix-foundry": {
-      "stars": 2816
+      "stars": 2828
     },
     "aws/context-ontology-accelerator": {
-      "stars": 1534
+      "stars": 1541
     },
     "databrickslabs/ontobricks": {
-      "stars": 684
+      "stars": 691
     },
     "gogoymh/auto-ontology-mcp": {
-      "stars": 666
+      "stars": 669
     },
     "gura105/operational-ontology": {
       "stars": 241
     },
     "cloudbadal007/foundry-ontology-open": {
-      "stars": 127
+      "stars": 129
     },
     "palantir/osdk-ts": {
       "stars": 130
@@ -38,142 +38,145 @@
       "stars": 22
     },
     "qiantongtech/qOntology": {
-      "stars": 580
+      "stars": 600
     },
     "hydra-db/selfgraph": {
       "stars": 388
     },
+    "OntoForgeLab/OpenOntologyAgent": {
+      "stars": 0
+    },
     "gogoymh/ontology-anything": {
-      "stars": 1859
+      "stars": 1928
     },
     "ruc-datalab/EvoOntology": {
-      "stars": 1466
+      "stars": 1473
     },
     "monarch-initiative/ontogpt": {
-      "stars": 1138
+      "stars": 1139
     },
     "KRR-Oxford/DeepOnto": {
-      "stars": 336
+      "stars": 338
     },
     "Longado/ontopoc": {
       "stars": 201
     },
     "gogoymh/meta-ontology-lean": {
-      "stars": 93
+      "stars": 97
     },
     "Dongbumlee/ontosmith": {
-      "stars": 326
+      "stars": 329
     },
     "cube-js/cube": {
-      "stars": 21778
+      "stars": 21798
     },
     "dbt-labs/metricflow": {
       "stars": 1961
     },
     "Canner/WrenAI": {
-      "stars": 18617
+      "stars": 18643
     },
     "deeplethe/ontology2sql": {
       "stars": 49
     },
     "open-metadata/OpenMetadata": {
-      "stars": 16174
+      "stars": 16182
     },
     "datahub-project/datahub": {
-      "stars": 13150
+      "stars": 13152
     },
     "apache/atlas": {
       "stars": 2174
     },
     "microsoft/graphrag": {
-      "stars": 37204
+      "stars": 37527
     },
     "getzep/graphiti": {
-      "stars": 33876
+      "stars": 33961
     },
     "topoteretes/cognee": {
-      "stars": 34157
+      "stars": 34217
     },
     "neo4j/neo4j-graphrag-python": {
-      "stars": 1358
+      "stars": 1360
     },
     "ontogr/agentic-graphrag": {
       "stars": 211
     },
     "open-policy-agent/opa": {
-      "stars": 12633
+      "stars": 12650
     },
     "cedar-policy/cedar": {
-      "stars": 1982
+      "stars": 1991
     },
     "openfga/openfga": {
-      "stars": 6328
+      "stars": 6337
     },
     "archestra-ai/OpenAPPA": {
-      "stars": 1705
+      "stars": 1706
     },
     "apache/ossie": {
-      "stars": 3042
+      "stars": 3054
     },
     "semanticarts/gist": {
       "stars": 254
     },
     "edmcouncil/fibo": {
-      "stars": 858
+      "stars": 863
     },
     "BrickSchema/Brick": {
       "stars": 421
     },
     "BFO-ontology/BFO-2020": {
-      "stars": 262
+      "stars": 263
     },
     "schemaorg/schemaorg": {
-      "stars": 6348
+      "stars": 6350
     },
     "protegeproject/protege": {
-      "stars": 1704
+      "stars": 1713
     },
     "linkml/linkml": {
-      "stars": 755
+      "stars": 760
     },
     "ontodev/robot": {
       "stars": 341
     },
     "RDFLib/pySHACL": {
-      "stars": 389
+      "stars": 390
     },
     "RDFLib/rdflib": {
-      "stars": 2587
+      "stars": 2589
     },
     "pwin/owlready2": {
-      "stars": 231
+      "stars": 233
     },
     "dgarijo/Widoco": {
       "stars": 412
     },
     "NeverBlink-OSS/ohi": {
-      "stars": 161
+      "stars": 166
     },
     "apache/jena": {
-      "stars": 1542
+      "stars": 1543
     },
     "eclipse-rdf4j/rdf4j": {
       "stars": 430
     },
     "oxigraph/oxigraph": {
-      "stars": 2136
+      "stars": 2139
     },
     "ontop/ontop": {
-      "stars": 1082
+      "stars": 1085
     },
     "typedb/typedb": {
-      "stars": 4560
+      "stars": 4561
     },
     "terminusdb/terminusdb": {
-      "stars": 3513
+      "stars": 3515
     },
     "sierra-research/tau2-bench": {
-      "stars": 2691
+      "stars": 2700
     },
     "ServiceNow/WorkArena": {
       "stars": 285
@@ -194,10 +197,10 @@
       "stars": 136
     },
     "NVIDIA/auto-ontology-eval": {
-      "stars": 269
+      "stars": 271
     },
     "VanGong1999/FDE": {
-      "stars": 558
+      "stars": 567
     },
     "Leading-AI-IO/palantir-ontology-strategy": {
       "stars": 272
@@ -206,12 +209,12 @@
   "rising": [
     {
       "repo": "yuezhiai/jonex",
-      "stars": 2288,
+      "stars": 2337,
       "created": "2026-07-19"
     },
     {
       "repo": "sharptoolbox/ontology-driven-dev",
-      "stars": 619,
+      "stars": 622,
       "created": "2026-08-30"
     },
     {
@@ -225,8 +228,13 @@
       "created": "2026-09-17"
     },
     {
+      "repo": "utopian-yuan/ontology-book",
+      "stars": 140,
+      "created": "2026-11-20"
+    },
+    {
       "repo": "jesstalisman-ia/intentional-arrangement-skos",
-      "stars": 126,
+      "stars": 127,
       "created": "2026-08-06"
     }
   ],
@@ -234,6 +242,11 @@
     {
       "id": "2612.38064",
       "title": "maPO-Exec: An Execution Ontology for Efficient Multi-Agent Plan Execution and Fault Diagnosis",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "2612.40776",
+      "title": "The Ontology Bound: Measuring What Evaluations of Enterprise LLM Agents Can Detect",
       "date": "2026-12-22"
     },
     {
@@ -265,11 +278,6 @@
       "id": "2612.18004",
       "title": "Ontology-Driven Agents for Industrial Asset Operations",
       "date": "2026-12-11"
-    },
-    {
-      "id": "2612.14093",
-      "title": "Living, Governed Agent Memory in PostgreSQL (post-graph-rag) - Continuous-Time Decaying Signals, Concept Overlays, and Self-Auditing Ontologies",
-      "date": "2026-12-08"
     }
   ]
 }
