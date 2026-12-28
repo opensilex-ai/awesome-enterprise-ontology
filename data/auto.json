@@ -1,128 +1,128 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "repos": {
     "NVIDIA/auto-ontology": {
-      "stars": 21041
+      "stars": 21101
     },
     "unitycatalog/unitycatalog": {
-      "stars": 4463
+      "stars": 4476
     },
     "semantica-agi/semantica": {
-      "stars": 15188
+      "stars": 15201
     },
     "deeplethe/utopia": {
-      "stars": 7574
+      "stars": 7778
     },
     "HelixDB/helix-foundry": {
-      "stars": 2828
+      "stars": 2838
     },
     "aws/context-ontology-accelerator": {
-      "stars": 1541
+      "stars": 1543
     },
     "databrickslabs/ontobricks": {
-      "stars": 691
+      "stars": 693
     },
     "gogoymh/auto-ontology-mcp": {
-      "stars": 669
+      "stars": 671
     },
     "gura105/operational-ontology": {
-      "stars": 241
+      "stars": 242
     },
     "cloudbadal007/foundry-ontology-open": {
       "stars": 129
     },
     "palantir/osdk-ts": {
-      "stars": 130
+      "stars": 132
     },
     "palantir/palantir-mcp": {
       "stars": 22
     },
     "qiantongtech/qOntology": {
-      "stars": 600
+      "stars": 611
     },
     "hydra-db/selfgraph": {
-      "stars": 388
+      "stars": 390
     },
     "OntoForgeLab/OpenOntologyAgent": {
       "stars": 0
     },
     "gogoymh/ontology-anything": {
-      "stars": 1928
+      "stars": 1949
     },
     "ruc-datalab/EvoOntology": {
-      "stars": 1473
+      "stars": 1475
     },
     "monarch-initiative/ontogpt": {
-      "stars": 1139
+      "stars": 1140
     },
     "KRR-Oxford/DeepOnto": {
       "stars": 338
     },
     "Longado/ontopoc": {
-      "stars": 201
+      "stars": 202
     },
     "gogoymh/meta-ontology-lean": {
       "stars": 97
     },
     "Dongbumlee/ontosmith": {
-      "stars": 329
+      "stars": 354
     },
     "cube-js/cube": {
-      "stars": 21798
+      "stars": 21807
     },
     "dbt-labs/metricflow": {
-      "stars": 1961
+      "stars": 1963
     },
     "Canner/WrenAI": {
-      "stars": 18643
+      "stars": 18649
     },
     "deeplethe/ontology2sql": {
       "stars": 49
     },
     "open-metadata/OpenMetadata": {
-      "stars": 16182
+      "stars": 16195
     },
     "datahub-project/datahub": {
-      "stars": 13152
+      "stars": 13156
     },
     "apache/atlas": {
-      "stars": 2174
+      "stars": 2176
     },
     "microsoft/graphrag": {
-      "stars": 37527
+      "stars": 37552
     },
     "getzep/graphiti": {
-      "stars": 33961
+      "stars": 33990
     },
     "topoteretes/cognee": {
-      "stars": 34217
+      "stars": 34248
     },
     "neo4j/neo4j-graphrag-python": {
-      "stars": 1360
+      "stars": 1359
     },
     "ontogr/agentic-graphrag": {
-      "stars": 211
+      "stars": 212
     },
     "open-policy-agent/opa": {
-      "stars": 12650
+      "stars": 12655
     },
     "cedar-policy/cedar": {
-      "stars": 1991
+      "stars": 1995
     },
     "openfga/openfga": {
-      "stars": 6337
+      "stars": 6341
     },
     "archestra-ai/OpenAPPA": {
-      "stars": 1706
+      "stars": 1707
     },
     "apache/ossie": {
-      "stars": 3054
+      "stars": 3065
     },
     "semanticarts/gist": {
       "stars": 254
     },
     "edmcouncil/fibo": {
-      "stars": 863
+      "stars": 864
     },
     "BrickSchema/Brick": {
       "stars": 421
@@ -131,37 +131,37 @@
       "stars": 263
     },
     "schemaorg/schemaorg": {
-      "stars": 6350
+      "stars": 6351
     },
     "protegeproject/protege": {
-      "stars": 1713
+      "stars": 1716
     },
     "linkml/linkml": {
-      "stars": 760
+      "stars": 761
     },
     "ontodev/robot": {
-      "stars": 341
+      "stars": 342
     },
     "RDFLib/pySHACL": {
       "stars": 390
     },
     "RDFLib/rdflib": {
-      "stars": 2589
+      "stars": 2590
     },
     "pwin/owlready2": {
       "stars": 233
     },
     "dgarijo/Widoco": {
-      "stars": 412
+      "stars": 413
     },
     "NeverBlink-OSS/ohi": {
-      "stars": 166
+      "stars": 169
     },
     "apache/jena": {
-      "stars": 1543
+      "stars": 1544
     },
     "eclipse-rdf4j/rdf4j": {
-      "stars": 430
+      "stars": 431
     },
     "oxigraph/oxigraph": {
       "stars": 2139
@@ -170,13 +170,13 @@
       "stars": 1085
     },
     "typedb/typedb": {
-      "stars": 4561
+      "stars": 4564
     },
     "terminusdb/terminusdb": {
       "stars": 3515
     },
     "sierra-research/tau2-bench": {
-      "stars": 2700
+      "stars": 2708
     },
     "ServiceNow/WorkArena": {
       "stars": 285
@@ -185,7 +185,7 @@
       "stars": 191
     },
     "microsoft/STATE-Bench": {
-      "stars": 117
+      "stars": 118
     },
     "devrev/enterprise-bench": {
       "stars": 106
@@ -197,19 +197,19 @@
       "stars": 136
     },
     "NVIDIA/auto-ontology-eval": {
-      "stars": 271
+      "stars": 272
     },
     "VanGong1999/FDE": {
-      "stars": 567
+      "stars": 578
     },
     "Leading-AI-IO/palantir-ontology-strategy": {
-      "stars": 272
+      "stars": 273
     }
   },
   "rising": [
     {
       "repo": "yuezhiai/jonex",
-      "stars": 2337,
+      "stars": 2351,
       "created": "2026-07-19"
     },
     {
@@ -219,22 +219,22 @@
     },
     {
       "repo": "FengZhenfei/carrel",
-      "stars": 430,
+      "stars": 431,
       "created": "2026-09-28"
     },
     {
-      "repo": "NingyuSUN/bioai-evidence-validator",
-      "stars": 148,
-      "created": "2026-09-17"
-    },
-    {
       "repo": "utopian-yuan/ontology-book",
-      "stars": 140,
+      "stars": 161,
       "created": "2026-11-20"
     },
     {
+      "repo": "NingyuSUN/bioai-evidence-validator",
+      "stars": 149,
+      "created": "2026-09-17"
+    },
+    {
       "repo": "jesstalisman-ia/intentional-arrangement-skos",
-      "stars": 127,
+      "stars": 128,
       "created": "2026-08-06"
     }
   ],
