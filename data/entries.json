@@ -128,6 +128,12 @@
         "url": "https://github.com/OntoForgeLab/OpenOntologyAgent",
         "en": "Agents build interactive web apps from a versioned business ontology and check the results against its rules.",
         "zh": "多个智能体基于同一版本的业务本体生成交互式网页应用，并按本体中的规则核验业务结果。"
+      },
+      {
+        "name": "ClickHouse Loom",
+        "url": "https://github.com/ClickHouse/loom",
+        "en": "Self-hosted context server for coding agents whose team vocabulary gives each term usage notes and code refs checked against its code index, flags a term when that code changes, and exports to a YAML file that is planned and applied through pull requests.",
+        "zh": "面向编程智能体的自托管上下文服务器：团队词汇表中的每个术语带有使用说明和经代码索引校验的代码引用，代码变更时标记该术语，并可导出为 YAML 文件，通过 pull request 规划和应用。"
       }
     ]
   },
