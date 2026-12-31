@@ -1,62 +1,62 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "repos": {
     "NVIDIA/auto-ontology": {
-      "stars": 21163
+      "stars": 21209
     },
     "unitycatalog/unitycatalog": {
-      "stars": 4495
+      "stars": 4506
     },
     "semantica-agi/semantica": {
-      "stars": 15216
+      "stars": 15223
     },
     "deeplethe/utopia": {
-      "stars": 8030
+      "stars": 8322
     },
     "HelixDB/helix-foundry": {
-      "stars": 2859
+      "stars": 2867
     },
     "aws/context-ontology-accelerator": {
-      "stars": 1549
+      "stars": 1554
     },
     "databrickslabs/ontobricks": {
-      "stars": 696
+      "stars": 699
     },
     "gogoymh/auto-ontology-mcp": {
-      "stars": 674
+      "stars": 676
     },
     "gura105/operational-ontology": {
-      "stars": 244
+      "stars": 248
     },
     "cloudbadal007/foundry-ontology-open": {
-      "stars": 129
+      "stars": 130
     },
     "palantir/osdk-ts": {
-      "stars": 133
+      "stars": 135
     },
     "palantir/palantir-mcp": {
       "stars": 22
     },
     "qiantongtech/qOntology": {
-      "stars": 628
+      "stars": 643
     },
     "hydra-db/selfgraph": {
-      "stars": 392
+      "stars": 393
     },
     "OntoForgeLab/OpenOntologyAgent": {
       "stars": 1
     },
     "ClickHouse/loom": {
-      "stars": 411
+      "stars": 414
     },
     "gogoymh/ontology-anything": {
-      "stars": 1971
+      "stars": 1988
     },
     "ruc-datalab/EvoOntology": {
-      "stars": 1481
+      "stars": 1493
     },
     "monarch-initiative/ontogpt": {
-      "stars": 1141
+      "stars": 1143
     },
     "KRR-Oxford/DeepOnto": {
       "stars": 339
@@ -65,94 +65,94 @@
       "stars": 202
     },
     "gogoymh/meta-ontology-lean": {
-      "stars": 97
+      "stars": 99
     },
     "Dongbumlee/ontosmith": {
-      "stars": 372
+      "stars": 373
     },
     "cube-js/cube": {
-      "stars": 21835
+      "stars": 21845
     },
     "dbt-labs/metricflow": {
-      "stars": 1969
+      "stars": 1973
     },
     "Canner/WrenAI": {
-      "stars": 18659
+      "stars": 18667
     },
     "deeplethe/ontology2sql": {
       "stars": 49
     },
     "open-metadata/OpenMetadata": {
-      "stars": 16208
+      "stars": 16220
     },
     "datahub-project/datahub": {
-      "stars": 13161
+      "stars": 13167
     },
     "apache/atlas": {
-      "stars": 2176
+      "stars": 2178
     },
     "microsoft/graphrag": {
-      "stars": 37577
+      "stars": 37585
     },
     "getzep/graphiti": {
-      "stars": 34042
+      "stars": 34078
     },
     "topoteretes/cognee": {
-      "stars": 34304
+      "stars": 34345
     },
     "neo4j/neo4j-graphrag-python": {
       "stars": 1360
     },
     "ontogr/agentic-graphrag": {
-      "stars": 212
+      "stars": 213
     },
     "open-policy-agent/opa": {
-      "stars": 12662
+      "stars": 12671
     },
     "cedar-policy/cedar": {
-      "stars": 1997
+      "stars": 1999
     },
     "openfga/openfga": {
-      "stars": 6347
+      "stars": 6354
     },
     "archestra-ai/OpenAPPA": {
-      "stars": 1707
+      "stars": 1706
     },
     "apache/ossie": {
-      "stars": 3076
+      "stars": 3084
     },
     "semanticarts/gist": {
       "stars": 254
     },
     "edmcouncil/fibo": {
-      "stars": 866
+      "stars": 869
     },
     "BrickSchema/Brick": {
-      "stars": 422
+      "stars": 424
     },
     "BFO-ontology/BFO-2020": {
-      "stars": 264
+      "stars": 265
     },
     "schemaorg/schemaorg": {
       "stars": 6355
     },
     "protegeproject/protege": {
-      "stars": 1718
+      "stars": 1719
     },
     "linkml/linkml": {
-      "stars": 762
+      "stars": 763
     },
     "ontodev/robot": {
       "stars": 342
     },
     "RDFLib/pySHACL": {
-      "stars": 391
+      "stars": 393
     },
     "RDFLib/rdflib": {
       "stars": 2591
     },
     "pwin/owlready2": {
-      "stars": 233
+      "stars": 234
     },
     "dgarijo/Widoco": {
       "stars": 413
@@ -161,25 +161,25 @@
       "stars": 171
     },
     "apache/jena": {
-      "stars": 1546
+      "stars": 1547
     },
     "eclipse-rdf4j/rdf4j": {
       "stars": 431
     },
     "oxigraph/oxigraph": {
-      "stars": 2143
+      "stars": 2146
     },
     "ontop/ontop": {
-      "stars": 1088
+      "stars": 1090
     },
     "typedb/typedb": {
       "stars": 4566
     },
     "terminusdb/terminusdb": {
-      "stars": 3516
+      "stars": 3517
     },
     "sierra-research/tau2-bench": {
-      "stars": 2718
+      "stars": 2723
     },
     "ServiceNow/WorkArena": {
       "stars": 285
@@ -200,10 +200,10 @@
       "stars": 136
     },
     "NVIDIA/auto-ontology-eval": {
-      "stars": 274
+      "stars": 275
     },
     "VanGong1999/FDE": {
-      "stars": 586
+      "stars": 593
     },
     "Leading-AI-IO/palantir-ontology-strategy": {
       "stars": 273
@@ -212,12 +212,12 @@
   "rising": [
     {
       "repo": "yuezhiai/jonex",
-      "stars": 2375,
+      "stars": 2409,
       "created": "2026-07-19"
     },
     {
       "repo": "sharptoolbox/ontology-driven-dev",
-      "stars": 625,
+      "stars": 626,
       "created": "2026-08-30"
     },
     {
@@ -227,7 +227,7 @@
     },
     {
       "repo": "utopian-yuan/ontology-book",
-      "stars": 173,
+      "stars": 186,
       "created": "2026-11-20"
     },
     {
@@ -242,6 +242,16 @@
     }
   ],
   "papers": [
+    {
+      "id": "2612.48057",
+      "title": "Does the Decision Change When the Agent Does? A Shared Decision Ontology for LLM Agents",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "2612.47277",
+      "title": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
+      "date": "2026-12-29"
+    },
     {
       "id": "2612.38064",
       "title": "maPO-Exec: An Execution Ontology for Efficient Multi-Agent Plan Execution and Fault Diagnosis",
@@ -271,16 +281,6 @@
       "id": "2612.21501",
       "title": "Ontology-Guided Memory for Consequence-Aware Visual Task Planning",
       "date": "2026-12-14"
-    },
-    {
-      "id": "2612.18321",
-      "title": "How Humans Could Tame AI Agents: Contract-Based, Ontology-Grounded and Verifiable Governance of LLM Agents",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "2612.18004",
-      "title": "Ontology-Driven Agents for Industrial Asset Operations",
-      "date": "2026-12-11"
     }
   ]
 }
